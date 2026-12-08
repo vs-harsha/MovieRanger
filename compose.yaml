@@ -1,0 +1,6 @@
+services:
+  movieranger:
+    image: movieranger
+    build:
+      context: .
+      dockerfile: ./Dockerfile

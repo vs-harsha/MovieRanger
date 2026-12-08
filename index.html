@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23dc2626' width='100' height='100'/><text x='50' y='65' font-size='70' font-weight='bold' fill='white' text-anchor='middle'>M</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="MovieRanger" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#050505" />
+    <meta name="description" content="MovieRanger - A premium Netflix-style movie website featuring Blu-ray ISO, REMUX, and WEB-DL formats with multi-language support." />
+    <meta name="keywords" content="movies, bluray, remux, iso, streaming, cinema, films" />
+    <meta name="author" content="MovieRanger" />
+    <meta property="og:title" content="MovieRanger - Premium Movie Hub" />
+    <meta property="og:description" content="Premium Netflix-style movie website with Blu-ray ISO, REMUX, and WEB-DL formats" />
+    <meta property="og:type" content="website" />
+    <title>MovieRanger - Premium Movie Hub</title>
+
+    <!--
+      Preconnect: opens the TCP + TLS handshake to external badge image domains
+      before the browser encounters them in JS. This saves 50-300ms RTT for
+      badge images that appear in the HeroBanner.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="preconnect" href="https://us.blu-raydisc.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.brandfetch.io" crossorigin />
+    <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin />
+
+    <!--
+      DNS-prefetch: cheaper fallback for browsers that don't support preconnect.
+      Resolves DNS for these origins early.
+    -->
+    <link rel="dns-prefetch" href="https://us.blu-raydisc.com" />
+    <link rel="dns-prefetch" href="https://cdn.brandfetch.io" />
+    <link rel="dns-prefetch" href="https://upload.wikimedia.org" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

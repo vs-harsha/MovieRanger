@@ -1,0 +1,964 @@
+[
+  {
+    "id": 1,
+    "title": "Oppenheimer",
+    "year": 2023,
+    "genre": [
+      "Drama",
+      "History",
+      "Thriller"
+    ],
+    "rating": "8.4",
+    "description": "The story of American scientist J. Robert Oppenheimer and his role in the development of the atomic bomb during World War II.",
+    "poster": "/posters/oppenheimer.jpg",
+    "banner": "/banners/oppenheimer-banner.jpg",
+    "trailer": "uYPbbksJxIg",
+    "studio": "UNIVERSAL PICTURES",
+    "duration": "3 hr 0 min",
+    "rated": "U/A 16+ Violence, Language.",
+    "copyright": "2023 Universal Studios. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "UHD 2160p ISO",
+        "quality": "4K",
+        "type": "ISO"
+      },
+      {
+        "name": "Blu-ray REMUX",
+        "quality": "1080p",
+        "type": "REMUX"
+      },
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "EN",
+      "HI"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "Dolby Vision",
+      "5.1 Audio"
+    ],
+    "isTrending": false,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {
+      "ISO": "https://drive.google.com/file/d/1kCcIVs-IYZJx_z4bfhvviohncIcRmFHA/view?usp=drive_link",
+      "REMUX": "https://drive.google.com/file/d/1kCcIVs-IYZJx_z4bfhvviohncIcRmFHA/view?usp=drive_link",
+      "WEB-DL": "https://drive.google.com/file/d/1kCcIVs-IYZJx_z4bfhvviohncIcRmFHA/view?usp=drive_link"
+    },
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": false,
+      "hasBluray": true,
+      "hasDolbyAtmos": false,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": false,
+      "has5_1": true,
+      "has7_1": true,
+      "hasIMAX": true,
+      "hasHDR": false
+    },
+    "is60FPS": false
+  },
+  {
+    "id": 2,
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "genre": [
+      "Action",
+      "Adventure",
+      "Science Fiction"
+    ],
+    "rating": "8.1",
+    "description": "Paul Atreides travels to the dangerous planet Arrakis to ensure the future of his family and people.",
+    "poster": "/posters/dune-part-two.jpg",
+    "banner": "/banners/dune-part-two-banner.jpg",
+    "trailer": "bVNPRCv431M",
+    "studio": "WARNER BROS.",
+    "duration": "2 hr 46 min",
+    "rated": "U/A 16+ Violence, Language.",
+    "copyright": "2024 Warner Bros. Entertainment Inc. and Legendary.",
+    "formats": [
+      {
+        "name": "UHD 2160p ISO",
+        "quality": "4K",
+        "type": "ISO"
+      },
+      {
+        "name": "Untouched Blu-ray ISO",
+        "quality": "1080p",
+        "type": "ISO"
+      },
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      },
+      {
+        "name": "WEB-DL 1080p",
+        "quality": "1080p",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "EN",
+      "HI",
+      "TE"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "DTS-HD MA",
+      "5.1 Audio"
+    ],
+    "isTrending": false,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true
+  },
+  {
+    "id": 3,
+    "title": "RRR",
+    "year": 2022,
+    "genre": [
+      "Action",
+      "Drama",
+      "History"
+    ],
+    "rating": "7.8",
+    "description": "A fictional story about two legendary revolutionaries, Alluri Sitarama Raju and Komaram Bheem, and their journey against British colonial rule in India.",
+    "poster": "/posters/rrr.jpg",
+    "banner": "/banners/rrr-banner.jpg",
+    "trailer": "NgBoMJy386M",
+    "studio": "DVV Entertainment",
+    "duration": "3 hr 7 min",
+    "rated": "UA 16+ Violence",
+    "copyright": "2022 DVV Entertainment. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "Untouched UHD 2160p ISO",
+        "quality": "4K",
+        "type": "ISO"
+      },
+      {
+        "name": "1080p ISO",
+        "quality": "1080p",
+        "type": "ISO"
+      },
+      {
+        "name": "Blu-Ray REMUX",
+        "quality": "1080p",
+        "type": "REMUX"
+      },
+      {
+        "name": "WEB-DL 1080p",
+        "quality": "1080p",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "Telugu",
+      "Japanese"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "DTS-HD MA",
+      "5.1 Audio"
+    ],
+    "isTrending": true,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {},
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": true,
+      "hasBluray": false,
+      "hasDolbyAtmos": true,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": false,
+      "has5_1": true,
+      "has7_1": true,
+      "hasHDR": true,
+      "hasIMAX": true,
+      "has4KBluray": true
+    },
+    "is60FPS": false
+  },
+  {
+    "id": 4,
+    "title": "Salaar",
+    "year": 2023,
+    "genre": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "rating": "6.6",
+    "description": "A gang leader tries to keep a promise made to his dying friend and takes on the other criminal gangs in a violent struggle for power.",
+    "poster": "/posters/salaar.jpg",
+    "banner": "/banners/salaar-banner.jpg",
+    "trailer": "4GPvYMKtrtI",
+    "studio": "Hombale Films",
+    "duration": "2 hr 55 min",
+    "rated": "A Violence",
+    "copyright": "2023 Hombale Films. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "1080p ISO",
+        "quality": "1080p",
+        "type": "ISO"
+      },
+      {
+        "name": "Blu-ray REMUX",
+        "quality": "1080p",
+        "type": "REMUX"
+      },
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "Telugu"
+    ],
+    "audio": [
+      "DTS-HD MA",
+      "Dolby Digital Plus",
+      "5.1 Audio"
+    ],
+    "isTrending": true,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {
+      "ISO": "https://new1.gdflix.app/file/1ZMuE3gUnwbVzHD",
+      "REMUX": "https://new1.gdflix.app/file/DPQTipo1NOUXM43",
+      "WEB-DL": "https://new1.gdflix.app/file/jZm6L4LjSCbapFb"
+    },
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": true,
+      "hasBluray": true,
+      "hasDolbyAtmos": true,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": false,
+      "has5_1": true,
+      "has7_1": false
+    }
+  },
+  {
+    "id": 5,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": [
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "rating": "8.6",
+    "description": "A team of astronauts travels through a wormhole in space in an attempt to ensure humanity's survival.",
+    "poster": "/posters/interstellar.jpg",
+    "banner": "/banners/interstellar-banner.jpg",
+    "trailer": "zSWdZVtXT7E",
+    "studio": "PARAMOUNT PICTURES",
+    "duration": "2 hr 49 min",
+    "rated": "U/A 13+ Language, Thematic Elements.",
+    "copyright": "2014 Paramount Pictures Corporation and Warner Bros. Entertainment Inc.",
+    "formats": [
+      {
+        "name": "Untouched 4K Blu-ray ISO",
+        "quality": "2160p",
+        "type": "ISO"
+      },
+      {
+        "name": "1080p ISO",
+        "quality": "1080p",
+        "type": "Iso"
+      },
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "EN"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "DTS-HD MA",
+      "TrueHD"
+    ],
+    "isTrending": false,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {
+      "ISO": "https://new1.gdflix.app/file/0NjmbzMgWooK2xM",
+      "Iso": "https://new1.gdflix.app/file/4dcyLi6OAjIiCGN"
+    },
+    "badges": {
+      "hasHD": true,
+      "has4KUHD": true,
+      "hasBluray": true,
+      "hasDolbyAtmos": false,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": true,
+      "has5_1": true,
+      "has7_1": true
+    }
+  },
+  {
+    "id": 6,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "rating": "9.0",
+    "description": "When the menace known as the Joker wreaks havoc and chaos on Gotham, Batman must accept one of the greatest psychological and physical tests.",
+    "poster": "/posters/the-dark-knight.jpg",
+    "banner": "/banners/the-dark-knight-banner.jpg",
+    "trailer": "EXeTwQWrcwY",
+    "studio": "WARNER BROS.",
+    "duration": "2 hr 32 min",
+    "rated": "U/A 16+ Violence, Disturbing Content.",
+    "copyright": "2008 Warner Bros. Entertainment Inc.",
+    "formats": [
+      {
+        "name": "UHD 2160p ISO",
+        "quality": "4K",
+        "type": "ISO"
+      },
+      {
+        "name": "1080p ISO",
+        "quality": "1080p",
+        "type": "Iso"
+      },
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      },
+      {
+        "name": "WEB-DL 1080p",
+        "quality": "1080p",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "EN",
+      "HI"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "DTS-HD MA"
+    ],
+    "isTrending": false,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true
+  },
+  {
+    "id": 7,
+    "title": "Avatar: The Way of Water",
+    "year": 2022,
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "rating": "8.1",
+    "description": "Jake Sully and his family work to survive when an ancient threat emerges on Pandora.",
+    "poster": "/posters/avatar-way-of-water.jpg",
+    "banner": "/banners/avatar-way-of-water-banner.jpg",
+    "trailer": "d9MyW72ELq0",
+    "studio": "20TH CENTURY STUDIOS",
+    "duration": "3 hr 12 min",
+    "rated": "U/A 13+ Violence, Language.",
+    "copyright": "2022 20th Century Studios. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      },
+      {
+        "name": "UHD ISO",
+        "quality": "2160p",
+        "type": "ISO"
+      },
+      {
+        "name": "FULL-HD 1080p ISO",
+        "quality": "1080p",
+        "type": "ISO"
+      }
+    ],
+    "languages": [
+      "EN",
+      "HI",
+      "TE"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "DTS-HD MA",
+      "5.1 Audio"
+    ],
+    "isTrending": true,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {
+      "ISO": "https://drive.google.com/file/d/1Z__yI9CO5_TJGLaRyUDyqxb2ds1hd_iR/view?usp=sharing",
+      "Iso": "https://drive.google.com/file/d/1Yyqq83tXs8kRE5oX8OqIm8rdsF-LDcjQ/view?usp=sharing"
+    },
+    "badges": {
+      "hasHD": true,
+      "has4KUHD": true,
+      "hasBluray": false,
+      "hasDolbyAtmos": true,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": true,
+      "has5_1": true,
+      "has7_1": true,
+      "has4KBluray": true,
+      "hasIMAX": true
+    }
+  },
+  {
+    "id": 8,
+    "title": "Sinners",
+    "year": 2025,
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "rating": "7.5",
+    "description": "Set in the American South, the story follows twin brothers who return to their hometown, only to discover a dark and sinister force waiting to welcome them back.",
+    "poster": "/posters/sinners.jpg",
+    "banner": "/banners/sinners-banner.jpg",
+    "trailer": "bKGxHflevuk",
+    "studio": "Warner Bros. Pictures",
+    "duration": "2 hr 17 min",
+    "rated": "A (Adults Only - CBFC, India)",
+    "copyright": "2025 Warner Bros. Pictures. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "UHD 2160p ISO",
+        "quality": "4K",
+        "type": "ISO"
+      }
+    ],
+    "languages": [
+      "EN"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "5.1 Audio"
+    ],
+    "isTrending": false,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {
+      "ISO": "https://ziponthefly.energycdn.com/download/Wx6AkTvad7Mz4f4o0MClCQ/2026-03-31_15:08:19.zip"
+    },
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": false,
+      "hasBluray": false,
+      "has4KBluray": true,
+      "hasDolbyAtmos": true,
+      "hasDTSHDMA": false,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": true,
+      "has60FPS": false,
+      "hasIMAX": true
+    }
+  },
+  {
+    "id": 9,
+    "title": "Aquaman",
+    "year": 2018,
+    "genre": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "rating": "6.8",
+    "description": "Arthur Curry, the half-human, half-Atlantean heir to the underwater kingdom of Atlantis, embarks on a journey to prevent a war between the worlds of ocean and land.",
+    "poster": "/posters/aquaman.jpg",
+    "banner": "/banners/aquaman-banner.jpg",
+    "trailer": "WDkg3h8PCVU",
+    "studio": "Warner Bros. Pictures",
+    "duration": "2 hr 23 min",
+    "rated": "UA 13+ (CBFC, India)",
+    "copyright": "2018 Warner Bros. Pictures. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "Untouched Blu-ray ISO",
+        "quality": "2160p",
+        "type": "ISO"
+      },
+      {
+        "name": "Blu-Ray REMUX",
+        "quality": "2160p",
+        "type": "REMUX"
+      },
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "EN",
+      "TE",
+      "HI",
+      "Tamil"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "DTS-HD MA"
+    ],
+    "isTrending": false,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {
+      "ISO": "https://drive.google.com/file/d/1qYAfJVl3d_e-KTK4W3xTL92wg5bdp0vz/view?usp=sharing",
+      "REMUX": "https://new16.gdflix.net/file/VLPt7O92CzB428Q",
+      "WEB-DL": "https://new16.gdflix.net/file/tuzgZ20bhWazm9z"
+    },
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": false,
+      "hasBluray": false,
+      "hasDolbyAtmos": true,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": true,
+      "has5_1": false,
+      "has7_1": true,
+      "hasIMAX": true,
+      "has4KBluray": true
+    },
+    "is60FPS": false
+  },
+  {
+    "id": 10,
+    "title": "The Avengers: Endgame",
+    "year": 2019,
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "rating": "8.4",
+    "description": "After the devastating events, the Avengers assemble once more to reverse Thanos' actions.",
+    "poster": "/posters/avengers-endgame.jpg",
+    "banner": "/banners/avengers-endgame-banner.jpg",
+    "trailer": "TcMBFSGVi1c",
+    "studio": "MARVEL STUDIOS",
+    "duration": "3 hr 1 min",
+    "rated": "U/A 13+ Violence, Language.",
+    "copyright": "2019 Marvel Studios. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "UHD 2160p ISO",
+        "quality": "4K",
+        "type": "ISO"
+      },
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      },
+      {
+        "name": "4K - ReMux",
+        "quality": "2160p",
+        "type": "BluRay"
+      }
+    ],
+    "languages": [
+      "EN",
+      "TE",
+      "HI"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "DTS-HD MA"
+    ],
+    "isTrending": false,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {
+      "ISO": "https://drive.google.com/file/d/1PistxDdpQ_lC7hfDFIygQEseO_WF-HFa/view?usp=sharing",
+      "REMUX": "https://hubdrive.space/file/20846512634",
+      "WEB-DL": "https://new16.gdflix.net/file/Pu1kiG0bG8J142h"
+    },
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": true,
+      "hasBluray": true,
+      "hasDolbyAtmos": false,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": true,
+      "has5_1": true,
+      "has7_1": true
+    }
+  },
+  {
+    "id": 11,
+    "title": "F1 The Movie",
+    "year": 2026,
+    "genre": [],
+    "rating": "8.5",
+    "description": "A high-octane Formula 1 racing drama that follows a veteran driver mentoring a young prodigy while competing at the highest level of motorsport.",
+    "poster": "/posters/f1-the-movie-movie.jpg",
+    "banner": "/banners/f1-the-movie-banner.jpg",
+    "trailer": "ge_ABjtYx88",
+    "studio": "Warner Bros.",
+    "duration": "2 hr 30 min",
+    "rated": "U/A 16+",
+    "copyright": "2024 Warner Bros. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "UHD 2160",
+        "quality": "4K",
+        "type": "ISO"
+      }
+    ],
+    "languages": [
+      "EN"
+    ],
+    "audio": [
+      "Dolby Atmos",
+      "DTS-HD MA"
+    ],
+    "isTrending": true,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": true,
+    "downloadLinks": {
+      "ISO": "https://drive.google.com/file/d/1wr1Kg7vBDZUFfuyf-0tn-Q71gw7VouTD/view?usp=sharing"
+    },
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": true,
+      "hasBluray": false,
+      "hasDolbyAtmos": true,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": false,
+      "has5_1": true,
+      "has7_1": true,
+      "hasIMAX": true,
+      "has4KBluray": true
+    },
+    "is60FPS": false
+  },
+  {
+    "title": "Avatar: Fire and Ash",
+    "year": 2026,
+    "genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "rating": "8.7",
+    "description": "Jake Sully and Neytiri face new threats on Pandora as they encounter a fierce Na'vi tribe connected to fire, leading to intense conflict and emotional trials.",
+    "poster": "/posters/avatar-fire_and-ash.jpg",
+    "banner": "/banners/avatar-fire-and-ash-banner.jpg",
+    "trailer": "Ma1x7ikpid8",
+    "studio": "20th Century Studios",
+    "duration": "3 hr 10 min",
+    "rated": "U/A 13+",
+    "copyright": "2026 20th Century Studios. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "WEB-DL 4K",
+        "quality": "4K",
+        "type": "WEB-DL"
+      },
+      {
+        "name": "WEB-DL 1080p",
+        "quality": "1080p",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "EN",
+      "HI",
+      "TE"
+    ],
+    "audio": [
+      "Dolby Atmos TrueHD",
+      "DTS-HD MA",
+      "5.1 Audio"
+    ],
+    "isTrending": true,
+    "isLatest": true,
+    "isBluray": false,
+    "isWebdl": true,
+    "downloadLinks": {
+      "WEB-DL": "https://drive.google.com/file/d/1BxhwUQmky19ccxHXBs4y6eCkpq6dHUaj/view?usp=sharing"
+    },
+    "id": 12,
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": true,
+      "hasBluray": false,
+      "hasDolbyAtmos": true,
+      "hasDTSHDMA": false,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": false,
+      "has5_1": true,
+      "has7_1": false
+    }
+  },
+  {
+    "id": 13,
+    "title": "Kalki 2898 - AD",
+    "year": 2024,
+    "genre": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "rating": "7.2",
+    "description": "A high-concept sci-fi saga set in a futuristic world where an ancient prophecy comes to life, blending mythology with advanced technology.",
+    "poster": "/posters/kalki-2898-ad.jpg",
+    "banner": "/banners/kalki-2898-ad-banner.jpg",
+    "trailer": "y1-w1kUGuz8",
+    "studio": "Vyjayanthi Movies",
+    "duration": "2 hr 56 min",
+    "rated": "U/A 13+",
+    "copyright": "2024 Vyjayanthi Movies. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "UHD 2160p AI Upscaled",
+        "quality": "4K 60FPS",
+        "type": "4KREMUX"
+      },
+      {
+        "name": " 1080p ISO",
+        "quality": "1080p",
+        "type": "ISO"
+      },
+      {
+        "name": "Blu-ray REMUX",
+        "quality": "1080p",
+        "type": "REMUX"
+      },
+      {
+        "name": "WEB-DL 2160p",
+        "quality": "4K",
+        "type": "WEB-DL"
+      }
+    ],
+    "languages": [
+      "Telugu",
+      "Hindi",
+      "Malayalam",
+      "Kannada"
+    ],
+    "audio": [
+      "DTS-HD MA",
+      "Dolby Atmos",
+      "5.1 Audio"
+    ],
+    "isTrending": true,
+    "isLatest": true,
+    "isBluray": true,
+    "isWebdl": true,
+    "is60FPS": true,
+    "downloadLinks": {
+      "4KREMUX": "https://new1.gdflix.app/file/EGoWxqtqWTicNze",
+      "ISO": "https://drive.google.com/file/d/1kCcIVs-IYZJx_z4bfhvviohncIcRmFHA/view?usp=drive_link",
+      "REMUX": "https://new1.gdflix.app/file/DCFzpCoYsOI54U3",
+      "WEB-DL": "https://drive.google.com/file/d/1lKtOTsmYybSzqYbdMnhOmzHXG3-No-jI/view?usp=sharing"
+    },
+    "badges": {
+      "hasHD": true,
+      "has4KUHD": true,
+      "hasBluray": true,
+      "has4KBluray": false,
+      "hasDolbyAtmos": true,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": true,
+      "has60FPS": true,
+      "hasIMAX": false
+    }
+  },
+  {
+    "title": "VIKRAM",
+    "year": 2022,
+    "genre": [
+      "Action, Thriller"
+    ],
+    "rating": "8.3",
+    "description": "Vikram is a 2022 Indian Tamil-language neo-noir action thriller film that serves as a spiritual successor to the 1986 film of the same name and the second installment in the Lokesh Cinematic Universe (LCU)",
+    "poster": "/posters/vikram.jpg",
+    "banner": "/banners/vikram-banner.jpg",
+    "trailer": "OKBMCL-frPU",
+    "studio": "Raaj Kamal Films International (RKFI).",
+    "duration": "2 hr 54 m",
+    "rated": "U/A 16+",
+    "copyright": "RKFI",
+    "formats": [
+      {
+        "name": "1080p BluRay ISO",
+        "quality": "1080p",
+        "type": "ISO"
+      }
+    ],
+    "languages": [
+      "Tamil"
+    ],
+    "audio": [
+      "DTS - HD MA"
+    ],
+    "isTrending": false,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": false,
+    "is60FPS": false,
+    "downloadLinks": {
+      "ISO": "https://new16.gdflix.net/file/XLCIjqj4E28IHMP"
+    },
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": false,
+      "hasBluray": true,
+      "has4KBluray": false,
+      "hasDolbyAtmos": false,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": false,
+      "has60FPS": false,
+      "hasIMAX": false,
+      "hasHDR": false
+    },
+    "id": 14
+  },
+  {
+    "title": "SAAHO",
+    "year": 2019,
+    "genre": [
+      "Action, Thriller, Crime"
+    ],
+    "rating": "5.0",
+    "description": "An undercover police officer becomes involved in a massive heist and a high-stakes battle between rival criminal gangs, uncovering shocking secrets along the way.",
+    "poster": "/posters/saaho.jpg",
+    "banner": "/banners/saaho-banner.jpg",
+    "trailer": "lD0-ztCFydA",
+    "studio": "UV Creations",
+    "duration": "2 hr 50 min",
+    "rated": "UA 13+",
+    "copyright": "2019 UV Creations. All Rights Reserved.",
+    "formats": [
+      {
+        "name": "BluRay ISO",
+        "quality": "1080p",
+        "type": "ISO"
+      }
+    ],
+    "languages": [
+      "Telugu, Japanese"
+    ],
+    "audio": [
+      "DTS - HD MA"
+    ],
+    "isTrending": true,
+    "isLatest": false,
+    "isBluray": true,
+    "isWebdl": false,
+    "is60FPS": false,
+    "downloadLinks": {
+      "ISO": "https://new16.gdflix.net/file/enkYAMXFeYsi9nZ"
+    },
+    "badges": {
+      "hasHD": true,
+      "has4KUHD": false,
+      "hasBluray": true,
+      "has4KBluray": false,
+      "hasDolbyAtmos": false,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": false,
+      "has60FPS": false,
+      "hasIMAX": false,
+      "hasHDR": false
+    },
+    "id": 15
+  },
+  {
+    "title": "Bahubali The Epic",
+    "year": 2025,
+    "genre": [
+      "Epic Action / Fantasy / Drama"
+    ],
+    "rating": "8.2",
+    "description": "Baahubali: The Epic is a combined, remastered version of S.S. Rajamouli’s legendary two-part Indian film saga (The Beginning and The Conclusion). It follows a young warrior who discovers his royal heritage and leads a rebellion to liberate the oppressed kingdom of Mahishmati from his ruthless uncle, Bhallaladeva",
+    "poster": "/posters/bahubalitheepic.jpg",
+    "banner": "/banners/bahubalitheepic-banner.jpg",
+    "trailer": "22oYiWnAcKM",
+    "studio": "Arka Media Works",
+    "duration": "3 hours 48 minutes",
+    "rated": "U/A",
+    "copyright": "© Arka Media Works",
+    "formats": [
+      {
+        "name": "ISO",
+        "quality": "1080p",
+        "type": "ISO"
+      }
+    ],
+    "languages": [
+      "Telugu, Japanese"
+    ],
+    "audio": [
+      "DTS-HDMA"
+    ],
+    "isTrending": false,
+    "isLatest": true,
+    "isBluray": true,
+    "isWebdl": false,
+    "is60FPS": false,
+    "downloadLinks": {
+      "ISO": "https://new1.gdflix.io/file/Iun5rg0Pw7TmcSw"
+    },
+    "badges": {
+      "hasHD": false,
+      "has4KUHD": false,
+      "hasBluray": true,
+      "has4KBluray": false,
+      "hasDolbyAtmos": false,
+      "hasDTSHDMA": true,
+      "hasDolbyVision": false,
+      "hasDolbyAtmosTrueHD": false,
+      "has60FPS": false,
+      "hasIMAX": false,
+      "hasHDR": false
+    },
+    "id": 16
+  }
+]

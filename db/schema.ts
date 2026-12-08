@@ -1,0 +1,40 @@
+import { boolean, integer, jsonb, pgTable, serial, text, timestamp } from 'drizzle-orm/pg-core'
+
+export const users = pgTable('users', {
+  id: serial('id').primaryKey(),
+  username: text('username').notNull().unique(),
+  fullName: text('full_name').notNull(),
+  email: text('email').notNull().unique(),
+  password: text('password').notNull(),
+  isVerified: boolean('is_verified').default(false).notNull(),
+  otp: text('otp'),
+  otpExpires: timestamp('otp_expires'),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+})
+
+export const movies = pgTable('movies', {
+  id: serial('id').primaryKey(),
+  title: text('title').notNull(),
+  year: integer('year').notNull(),
+  genre: jsonb('genre').$type<string[]>().default([]).notNull(),
+  rating: text('rating').default(''),
+  description: text('description').default(''),
+  poster: text('poster').default(''),
+  banner: text('banner').default(''),
+  trailer: text('trailer').default(''),
+  studio: text('studio').default(''),
+  duration: text('duration').default(''),
+  rated: text('rated').default(''),
+  copyright: text('copyright').default(''),
+  formats: jsonb('formats').$type<Array<{ name: string; quality: string; type: string }>>().default([]).notNull(),
+  languages: jsonb('languages').$type<string[]>().default([]).notNull(),
+  audio: jsonb('audio').$type<string[]>().default([]).notNull(),
+  isTrending: boolean('is_trending').default(false).notNull(),
+  isLatest: boolean('is_latest').default(false).notNull(),
+  isBluray: boolean('is_bluray').default(false).notNull(),
+  isWebdl: boolean('is_webdl').default(false).notNull(),
+  is60FPS: boolean('is_60fps').default(false).notNull(),
+  downloadLinks: jsonb('download_links').$type<Record<string, string>>().default({}).notNull(),
+  badges: jsonb('badges').$type<Record<string, boolean>>().default({}).notNull(),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+})
